@@ -40,7 +40,7 @@ This connector enables real-time monitoring and control of controller switchover
 
 ### Device Identification
 
-- **Displayed model name** (upper-right corner of the device web interface): **Maxiva MSCx Main Alt**
+- **Displayed model name** (upper-right corner of the device's web interface): **Maxiva MSCx Main Alt**
 - **Verified observed model numbers**: **UAXTE-2**, **VAXTE-6 M-A**
 
 ### Prerequisites
